@@ -10,15 +10,15 @@ We are the Artificial Intelligence Security (AISEC) Research Group at Xi'an Jiao
 <table>
 <tr>
 <td align="center"><b>Total Repositories 📚</b></td>
-<td align="center">34</td>
+<td align="center">33</td>
 </tr>
 <tr>
 <td align="center"><b>Total Stars ⭐</b></td>
-<td align="center">1967</td>
+<td align="center">1951</td>
 </tr>
 <tr>
 <td align="center"><b>Total Forks 🍴</b></td>
-<td align="center">145</td>
+<td align="center">143</td>
 </tr>
 </table>
 <!-- STATS_CARD_END -->
