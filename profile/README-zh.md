@@ -18,7 +18,7 @@
 </tr>
 <tr>
 <td align="center"><b>总 Fork 数 🍴</b></td>
-<td align="center">145</td>
+<td align="center">144</td>
 </tr>
 </table>
 <!-- STATS_CARD_END -->
